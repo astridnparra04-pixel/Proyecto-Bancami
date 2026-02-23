@@ -10,16 +10,16 @@
 <body class="bg-light">
 
 <main class="container d-flex justify-content-center align-items-center vh-100">
-  <section class="card p-4 shadow text-center" style="width: 400px;">
+  <section class="card p-4 shadow text-center login-card" style="width: 400px;">
     
     <!-- LOGO -->
-    <img  class="logo" src="../src/img/logo.png"  
+    <img src="../src/img/logo.png"  
          alt="Logo del Banco Nova"
          class="mb-3 img-fluid">
 
     <h1 class="mb-4">Iniciar Sesión</h1>
-
-    <form>
+    <!-- FORMULARIO -->
+    <form id="loginForm">
       <div class="mb-3 text-start">
         <label for="email" class="form-label">Correo electrónico</label>
         <input type="email" class="form-control" id="email" required>
@@ -29,12 +29,13 @@
         <label for="password" class="form-label">Contraseña</label>
         <input type="password" class="form-control" id="password" required>
       </div>
+      <p id="error" class="text-danger small"></p>
 
       <button type="submit" class="btn btn-primary w-100">Ingresar</button>
     </form>
-
+    
   </section>
 </main>
-
+<script src="src/js/login.js"></script>
 </body>
 </html>
