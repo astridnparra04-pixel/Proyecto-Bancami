@@ -1,0 +1,52 @@
+/* INDEX*/
+
+body {
+  background-color: #f8f9fa; /* bg-light equivalente */
+}
+
+.card {
+  width: 400px;
+}
+
+.logo {
+  max-width: 120px;
+}
+
+/*MOVIMIENTOS*/
+/* General */
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  min-width: 220px;
+  height: 100vh;
+}
+
+.sidebar .nav-link {
+  color: white;
+  font-weight: 500;
+}
+
+.sidebar .nav-link.active {
+  background-color: #ff7f00;
+  border-radius: 5px;
+}
+
+/* Logo */
+.logo {
+  max-width: 100px;
+}
+
+/* Cards */
+.card {
+  border-radius: 10px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+}
